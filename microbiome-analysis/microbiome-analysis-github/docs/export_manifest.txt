@@ -1,0 +1,1 @@
+原始 MicrobiomeAnalyst Download.zip 包含以下 14 個匯出檔案：\nprimary_piechart_0.png\nRhistory.R\ndata_normalized.csv\npairwise_alpha.csv\npiechart_abundances.csv\nmetadata.txt\nnorm_libsizes_0.png\nnorm_libsizes.csv\nalphadiversity.csv\notu_abundance.txt\ndata_original.csv\nalpha_diverbox_0.png\nalpha_diver_0.png\ndata_filtered.csv\n
